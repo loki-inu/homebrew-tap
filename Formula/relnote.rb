@@ -1,8 +1,8 @@
 class Relnote < Formula
   desc "Turn a git range into GitHub release notes or a CHANGELOG.md section"
   homepage "https://loki-inu.github.io/relnote/"
-  url "https://github.com/loki-inu/relnote/archive/refs/tags/v0.3.8.tar.gz"
-  sha256 "db0345f44c24c75846da728a7264b871f6b096be73973634e7a6360e5c20cfaf"
+  url "https://github.com/loki-inu/relnote/archive/refs/tags/v0.3.9.tar.gz"
+  sha256 "eaf21574d75ca23140abb0072f0bba43ee7a1262cd2f2215974baaaaa6cb732b"
   license "MIT"
   head "https://github.com/loki-inu/relnote.git", branch: "main"
 
